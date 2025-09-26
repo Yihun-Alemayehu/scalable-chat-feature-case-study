@@ -1,0 +1,17 @@
+{
+    "functions": {
+        "source": ".",
+        "runtime": "nodejs20",
+        "gen": 2,
+        "ignore": [
+            "node_modules",
+            ".git",
+            "firebase-debug.log",
+            "firebase-debug.*.log"
+        ]
+    },
+    "firestore": {
+        "rules": "firestore.rules",
+        "indexes": "firestore.indexes.json"
+    }
+}

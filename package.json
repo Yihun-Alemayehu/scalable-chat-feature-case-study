@@ -1,0 +1,31 @@
+{
+  "name": "chat-load-test",
+  "version": "1.0.0",
+  "description": "Load testing suite for chat platform - old vs new data models",
+  "type": "module",
+  "scripts": {
+    "test:old": "k6 run scenarios/scalability_old_model.test.js",
+    "test:new": "k6 run scenarios/scalability_new_model.test.js",
+    "test:all": "npm run test:old && npm run test:new",
+    "setup": "npm install && echo 'Setup complete. Configure environment variables and run tests.'",
+    "deploy": "cd cloud-functions && firebase deploy --only functions",
+    "clean": "rm -rf node_modules cloud-functions/node_modules"
+  },
+  "devDependencies": {
+    "@types/k6": "^0.47.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "load-testing",
+    "k6",
+    "firebase",
+    "firestore",
+    "scalability",
+    "chat",
+    "performance"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

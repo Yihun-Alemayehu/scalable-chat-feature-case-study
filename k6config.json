@@ -1,0 +1,23 @@
+{
+    "summaryTrendStats": [
+        "avg",
+        "min",
+        "med",
+        "max",
+        "p(90)",
+        "p(95)",
+        "p(99)"
+    ],
+    "summaryTimeUnit": "ms",
+    "noColor": false,
+    "quiet": false,
+    "verbose": false,
+    "logOutput": "stderr",
+    "logFormat": "json",
+    "ext": {
+        "loadimpact": {
+            "name": "Chat Platform Load Test",
+            "projectID": 0
+        }
+    }
+}
